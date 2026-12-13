@@ -1,0 +1,11 @@
+code,name,filiere,semester,hours
+IA101,Bases de données,IDIA,S1,48
+IA102,Programmation Python,IDIA,S1,42
+IA103,Statistiques,IDIA,S1,36
+IA104,Apprentissage automatique,IDIA,S3,48
+IA105,Systèmes ERP,IDIA,S3,36
+CY101,Réseaux informatiques,CYB,S1,48
+CY102,Systèmes Linux,CYB,S1,42
+CY103,Cryptographie,CYB,S3,36
+CY104,Sécurité des réseaux,CYB,S3,48
+CY105,Droit du numérique,CYB,S3,24

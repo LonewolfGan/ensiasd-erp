@@ -1,0 +1,68 @@
+<odoo>
+  <record id="student_grade" model="ir.rule">
+    <field name="name">student_grade</field>
+    <field name="model_id" ref="model_ensiasd_grade"/>
+    <field name="domain_force">[('student_id', '=', user.partner_id.id)]</field>
+    <field name="groups" eval="[(4, ref('group_student'))]"/>
+  </record>
+  <record id="student_result" model="ir.rule">
+    <field name="name">student_result</field>
+    <field name="model_id" ref="model_ensiasd_result"/>
+    <field name="domain_force">[('student_id', '=', user.partner_id.id)]</field>
+    <field name="groups" eval="[(4, ref('group_student'))]"/>
+  </record>
+  <record id="student_course" model="ir.rule">
+    <field name="name">student_course</field>
+    <field name="model_id" ref="model_ensiasd_course"/>
+    <field name="domain_force">[('state', '=', 'published'), ('module_id.filiere_id', '=', user.partner_id.filiere_id.id)]</field>
+    <field name="groups" eval="[(4, ref('group_student'))]"/>
+  </record>
+  <record id="student_exam" model="ir.rule">
+    <field name="name">student_exam</field>
+    <field name="model_id" ref="model_ensiasd_exam"/>
+    <field name="domain_force">[('filiere_id', '=', user.partner_id.filiere_id.id)]</field>
+    <field name="groups" eval="[(4, ref('group_student'))]"/>
+  </record>
+  <record id="student_schedule" model="ir.rule">
+    <field name="name">student_schedule</field>
+    <field name="model_id" ref="model_ensiasd_schedule"/>
+    <field name="domain_force">[('filiere_id', '=', user.partner_id.filiere_id.id)]</field>
+    <field name="groups" eval="[(4, ref('group_student'))]"/>
+  </record>
+  <record id="teacher_grade" model="ir.rule">
+    <field name="name">teacher_grade</field>
+    <field name="model_id" ref="model_ensiasd_grade"/>
+    <field name="domain_force">[('module_id.teacher_id.user_id', '=', user.id)]</field>
+    <field name="groups" eval="[(4, ref('group_teacher'))]"/>
+  </record>
+  <record id="admin_grade" model="ir.rule">
+    <field name="name">admin_grade</field>
+    <field name="model_id" ref="model_ensiasd_grade"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+    <field name="groups" eval="[(4, ref('group_admin'))]"/>
+  </record>
+  <record id="teacher_result" model="ir.rule">
+    <field name="name">teacher_result</field>
+    <field name="model_id" ref="model_ensiasd_result"/>
+    <field name="domain_force">[('module_id.teacher_id.user_id', '=', user.id)]</field>
+    <field name="groups" eval="[(4, ref('group_teacher'))]"/>
+  </record>
+  <record id="admin_result" model="ir.rule">
+    <field name="name">admin_result</field>
+    <field name="model_id" ref="model_ensiasd_result"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+    <field name="groups" eval="[(4, ref('group_admin'))]"/>
+  </record>
+  <record id="teacher_course" model="ir.rule">
+    <field name="name">teacher_course</field>
+    <field name="model_id" ref="model_ensiasd_course"/>
+    <field name="domain_force">[('teacher_id.user_id', '=', user.id)]</field>
+    <field name="groups" eval="[(4, ref('group_teacher'))]"/>
+  </record>
+  <record id="admin_course" model="ir.rule">
+    <field name="name">admin_course</field>
+    <field name="model_id" ref="model_ensiasd_course"/>
+    <field name="domain_force">[(1, '=', 1)]</field>
+    <field name="groups" eval="[(4, ref('group_admin'))]"/>
+  </record>
+</odoo>

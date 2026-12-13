@@ -1,0 +1,12 @@
+teacher,module,day,start,end,room
+P01,IA101,1,8.5,10.5,Salle A1
+P02,IA102,1,10.75,12.75,Salle A1
+P03,IA103,2,8.5,10.5,Salle A1
+P02,IA104,3,14.0,16.0,Salle A1
+P08,IA105,4,8.5,10.5,Salle A1
+P04,CY101,1,8.5,10.5,Salle B2
+P05,CY102,1,10.75,12.75,Salle B2
+P06,CY103,2,8.5,10.5,Salle B2
+P05,CY104,3,14.0,16.0,Salle B2
+P07,CY105,4,8.5,10.5,Salle B2
+P03,IA103,5,9.0,11.0,Salle A1
