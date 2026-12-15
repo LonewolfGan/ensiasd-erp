@@ -80,4 +80,4 @@ Créés par le script d'import, pour un usage local uniquement.
 
 ## Auteur
 
-ATLAS LONEWOLF
+ATLAS LONEWOLF et ZIZI Brahim
