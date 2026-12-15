@@ -78,6 +78,6 @@ Créés par le script d'import, pour un usage local uniquement.
 - La génération du résumé bloque l'écran pendant quelques dizaines de secondes.
 - Configuration destinée au développement : changer les mots de passe et activer HTTPS avant toute mise en production.
 
-## Auteur
+## Auteurs
 
-ATLAS LONEWOLF et ZIZI Brahim
+TCHOHLO Kodjo Fofo Honoré et ZIZI Brahim
